@@ -1,0 +1,20 @@
+{
+    "name": "curtistinkers/curtistinkers_cms_project",
+    "description": "Drupal recipe for a Project page content type",
+    "type": "drupal-recipe",
+    "authors": [
+        {
+            "name": "curtistinkers",
+            "email": "curtistinkers.commit@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "drupal/highlightjs_input_filter": "^1.1",
+        "drupal/linkit": "^7.0",
+        "drupal/scheduler":"^2.2",
+        "drupal/tagify": "^1.2",
+        "drupal/ui_icons": "^1.1",
+        "drupal/views_rss":"^2.4"
+    }
+}
