@@ -4,21 +4,31 @@ type: Curtis Tinkers CMS
 recipes:
   - drupal_cms_content_type_base
   - drupal_cms_media
+  # - drupal_cms_seo_tools
 install:
   - canvas
   - canvas_stark
   - ckeditor5
   # - comment
+  - content_moderation
   - curtistinkers_theme
   - cva
   - highlightjs_input_filter
   - linkit
+  - maxlength
   - media
+  - media_library
   - menu_link_content
   - node
+  - options
+  - path
+  - file
   - scheduler
+  - scheduler_content_moderation_integration
   - tagify
+  - text
   - ui_icons_menu
+  - user
   # - views_rss_core
   # - views_rss_media
 config:
