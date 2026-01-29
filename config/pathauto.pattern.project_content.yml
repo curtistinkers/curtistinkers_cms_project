@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: project_content
+label: 'Project content'
+type: 'canonical_entities:node'
+pattern: '/project/[node:title]'
+selection_criteria:
+  a4c9d9f6-4ccd-425d-9ed5-dc6d38939fee:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: a4c9d9f6-4ccd-425d-9ed5-dc6d38939fee
+    context_mapping:
+      node: node
+    bundles:
+      project: project
+selection_logic: and
+weight: -5
+relationships: {  }
