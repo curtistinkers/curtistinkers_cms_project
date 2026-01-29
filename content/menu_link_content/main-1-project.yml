@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 5e914e09-dc65-4fd0-83d0-621948ff7594
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    8782c450-a2eb-45a1-83c1-dedd17ba4b0d: canvas_page
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Projects
+  description:
+    -
+      value: 'A list of projects'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        icon:
+          target_id: 'phosphor:kanban'
+          settings:
+            phosphor:
+              size: '32'
+              color: '#000000'
+              alt: 'A list of projects'
+        icon_display: before
+      target_uuid: 8782c450-a2eb-45a1-83c1-dedd17ba4b0d
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: true
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

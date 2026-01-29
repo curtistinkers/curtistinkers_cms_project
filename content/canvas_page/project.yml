@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: canvas_page
+  uuid: 8782c450-a2eb-45a1-83c1-dedd17ba4b0d
+  default_langcode: en
+default:
+  revision_user:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  owner:
+    -
+      target_id: 1
+  title:
+    -
+      value: Projects
+  description:
+    -
+      value: "A list of every project I've attempted."
+  components:
+    -
+      uuid: ea1f05f1-c3dc-487e-9a1c-b4abcd511c5d
+      component_id: sdc.curtistinkers_theme.section
+      inputs:
+        width: 90%
+        columns: '100'
+        mobile_columns: '1'
+        margin_block_start: '0'
+        margin_block_end: '32'
+        padding_block_start: '16'
+        padding_block_end: '16'
+        section_header: true
+        section_footer: true
+    -
+      parent_uuid: ea1f05f1-c3dc-487e-9a1c-b4abcd511c5d
+      slot: header_slot
+      uuid: 163b026b-1789-4000-ba41-9a5b85f091c2
+      component_id: sdc.curtistinkers_theme.heading
+      inputs:
+        heading_text: Projects
+        level: 1
+        text_size: default
+        text_color: primary
+        align: left
+    -
+      parent_uuid: ea1f05f1-c3dc-487e-9a1c-b4abcd511c5d
+      slot: main_slot
+      uuid: 064eda86-beef-4e28-b2c1-6f74888602c5
+      component_id: block.views_block.project-all_project_pages_block
+      inputs:
+        label: 'All project pages'
+        label_display: '0'
+        views_label: ''
+        items_per_page: null
+  path:
+    -
+      alias: /projects
+      langcode: en
+  revision_translation_affected:
+    -
+      value: true
