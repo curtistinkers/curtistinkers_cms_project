@@ -27,4 +27,4 @@ description: 'Use <i>project page</i> to collect blog posts into a larger body o
 help: null
 new_revision: true
 preview_mode: 1
-display_submitted: true
+display_submitted: false
