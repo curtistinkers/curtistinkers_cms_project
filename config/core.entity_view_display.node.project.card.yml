@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.project.field_tags
     - node.type.project
   module:
-    - layout_builder
+    - text
     - user
 third_party_settings:
   layout_builder:
