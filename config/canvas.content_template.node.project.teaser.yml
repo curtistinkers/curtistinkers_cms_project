@@ -2,6 +2,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - canvas.component.sdc.curtistinkers_theme.card-blog
     - core.entity_view_mode.node.teaser
     - field.field.media.image.field_media_image
     - field.field.node.project.field_description
@@ -13,6 +14,7 @@ dependencies:
     - file
     - media
     - node
+    - options
     - user
 id: node.project.teaser
 content_entity_type_id: node
