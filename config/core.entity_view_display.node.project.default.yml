@@ -2,12 +2,15 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.project.field_bibliography
     - field.field.node.project.field_content
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_image
+    - field.field.node.project.field_related_content
     - field.field.node.project.field_tags
     - node.type.project
   module:
+    - linkit
     - text
     - user
 id: node.project.default
@@ -15,6 +18,19 @@ targetEntityType: node
 bundle: project
 mode: default
 content:
+  field_bibliography:
+    type: linkit
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: nofollow
+      target: _blank
+      linkit_profile: default
+    third_party_settings: {  }
+    weight: 4
+    region: content
   field_content:
     type: text_default
     label: hidden
@@ -30,6 +46,15 @@ content:
       link: false
     third_party_settings: {  }
     weight: 1
+    region: content
+  field_related_content:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: teaser
+      link: false
+    third_party_settings: {  }
+    weight: 5
     region: content
   field_tags:
     type: entity_reference_label

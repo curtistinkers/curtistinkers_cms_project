@@ -3,13 +3,15 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.project.field_bibliography
     - field.field.node.project.field_content
     - field.field.node.project.field_description
     - field.field.node.project.field_featured_image
+    - field.field.node.project.field_related_content
     - field.field.node.project.field_tags
     - node.type.project
   module:
-    - text
+    - layout_builder
     - user
 third_party_settings:
   layout_builder:
@@ -45,5 +47,7 @@ content:
     weight: 2
     region: content
 hidden:
+  field_bibliography: true
   field_content: true
+  field_related_content: true
   links: true
