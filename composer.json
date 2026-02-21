@@ -1,18 +1,35 @@
 {
     "name": "curtistinkers/curtistinkers_cms_project",
-    "description": "Drupal recipe for a Project page content type",
+    "description": "Drupal recipe for a Project page content type.",
     "type": "drupal-recipe",
+    "license": ["GPL-2.0-or-later"],
     "authors": [
         {
             "name": "curtistinkers",
-            "email": "curtistinkers.commit@gmail.com"
+            "homepage": "https://curtistinkers.com",
+            "role": "Creator"
         }
     ],
-    "minimum-stability": "dev",
+    "keywords": [
+        "drupal", "drupal-cms", "drupal-recipe", "curtistinkers-cms"
+    ],
+    "support": {
+        "source": "https://github.com/curtistinkers/curtistinkers_cms_project",
+        "issues": "https://github.com/curtistinkers/curtistinkers_cms_project/issues"
+    },
+    "repositories": {
+        "drupal": {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8",
+            "only": ["drupal-module/*, drupal-theme/*, drupal-recipe/*, drupal-profile/*"]
+        }
+    },
     "require": {
+        "curtistinkers/curtistinkers_cms_media": "dev-main",
+
         "drupal/drupal_cms_content_type_base": "^2",
-        "drupal/drupal_cms_media": "^2",
         "drupal/drupal_cms_seo_tools": "^2",
+
         "drupal/highlightjs_input_filter": "^1.1",
         "drupal/linkit": "^7.0",
         "drupal/maxlength":"^3.1",
